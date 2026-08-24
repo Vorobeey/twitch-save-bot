@@ -1,0 +1,12 @@
+{
+  "name": "twitch-save-bot",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "tmi.js": "^1.8.5",
+    "node-fetch": "^2.7.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
