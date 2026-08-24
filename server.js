@@ -7,7 +7,7 @@ const CHANNELS = ['#voodoosh', '#vorobe1ch'];
 const IGNORED_USERS = ['nightbot', 'streamelements', 'moobot', 'voodooshbot', 'justinfan'];
 
 // ВСТАВЬ ТВОЙ URL ИЗ GOOGLE APPS SCRIPT:
-const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/.../exec';
+const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbzZiaQVo1LAvo6NSev5if1LgaerWBqUBvfH4X8O3T9-rAjCw_0ezx0UfHGCo4unk9C7/exec';
 
 // -----------------
 
